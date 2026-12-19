@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Porter Robertson — Software developer in Oklahoma</title>
+<meta name="description" content="Explore Porter's football film tracker, scheduling tools for lawn crews, and 3D browser projects.">
+<meta name="theme-color" content="#f6f4ed">
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f6f4ed;color:#162023;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;max-width:1330px;padding:0 5%}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}a:hover{color:#994018}header,footer,nav,.controls,.rule{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}header,footer{padding:23px 0;font-weight:600;font-size:15px}header{border-bottom:1px solid}header b{letter-spacing:-.6px;font-size:19px}header b:before{content:'';display:inline-block;width:14px;height:14px;border:4px solid #df4b14;transform:rotate(-20deg);margin-right:11px;vertical-align:-4px}h1,h2,p,figure{margin:0}h1{font-size:clamp(60px,7.9vw,110px);letter-spacing:-.076em;line-height:.91;margin:22px 0 26px -0.055em}h1 span{color:#da490f}p{max-width:51ch;color:#374249}.hero{display:grid;grid-template-columns:1fr 1.12fr;gap:5%;align-items:center;padding:6vw 0}.intro p{max-width:37ch;font-size:clamp(17px,1.5vw,21px)}.tag,small,.controls,button{font:600 12px/1.45 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}.intro a,.links a{display:inline-block;font-weight:600; margin-top:20px}.intro a:after,.links a:after{content:" ↗";color:#b23608}.links{display:flex;flex-wrap:wrap;gap:0 20px;font-size:15px}.field{background:#0d2e34;color:white;border-radius:4px;overflow:hidden}.field svg{width:100%;display:block}.controls{padding:14px 5%;background:#102326;gap:12px}input{accent-color:#fe783f;flex:1;width:100px;min-width:65px;cursor:pointer}button{border:1px solid #709595;padding:8px 12px;background:none;color:white;cursor:pointer;border-radius:3px}button:hover{background:#205258}figcaption{font-size:13px;margin-top:8px;color:#4e585a}.rule{border-bottom:2px solid;padding:12px 0}.row{padding:36px 0;border-bottom:1px solid #c4c7be;display:grid;grid-template-columns:6% 39% 1fr;gap:2%}.row h2{font-size:clamp(29px,3.1vw,44px);letter-spacing:-.055em;line-height:1.05;margin-bottom:11px}.row small{color:#546460}.num{color:#a93a0c;padding-top:6px}aside{padding:44px 0;border-bottom:1px solid}aside p{margin-top:12px;max-width:65ch;font-size:20px}footer{padding-bottom:50px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ee6a20;outline-offset:4px}
+@media(max-width:800px){.hero{display:block;padding:48px 0 32px}figure{margin-top:36px}.row{grid-template-columns:34px 1fr;gap:14px 5px}.row>div:last-child{grid-column:2}.links a{margin-top:14px}nav{gap:14px}header{gap:12px}h1{font-size:clamp(58px,15vw,90px)}.controls,small,.tag{font-size:11px}header b{font-size:17px}header{font-size:14px}}
+</style>
+<header id="top"><b>Porter Robertson</b><nav><a href="https://github.com/Porspective">GitHub</a><a href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">LinkedIn</a></nav></header>
+<main>
+<section class="hero"><div class="intro"><div class="tag">Software developer · Oklahoma</div><h1>Porter<br>Robertson<span>.</span></h1>
+<p>I run Crimson Web. I build tools for small businesses and work on computer vision projects like tracking a player through a crowd on a football field.</p>
+<a href="https://porspective.github.io/read-the-field/film.html">Try the film tracker</a></div>
+<figure><div class="field">
+<svg viewBox="0 0 560 350" role="img" aria-label="Illustrated football route. Use the slider below to move the highlighted player along the route.">
+<defs><pattern id="lines" width="112" height="350" patternUnits="userSpaceOnUse"><path stroke="#386066" d="M56 0V350"/><path stroke="#53777a" stroke-dasharray="2 20.4" stroke-width="9" d="M0 120H112M0 230H112"/></pattern><circle id="mate" r="8" fill="#accdca"/><circle id="def" r="8" fill="none" stroke="#699b9e" stroke-width="3"/></defs>
+<path fill="url(#lines)" d="M0 0H560V350H0z"/>
+<g fill="#709598" font-family="monospace" font-size="19" text-anchor="middle"><text x="168" y="326">30</text><text x="280" y="326">40</text><text x="392" y="326">50</text></g>
+<use href="#mate" x="95" y="90"/><use href="#mate" x="95" y="142"/><use href="#mate" x="95" y="169"/><use href="#mate" x="95" y="196"/><use href="#mate" x="95" y="223"/><use href="#mate" x="43" y="187"/>
+<use href="#def" x="135" y="155"/><use href="#def" x="135" y="209"/><use href="#def" x="211" y="85"/><use href="#def" x="253" y="180"/><use href="#def" x="390" y="151"/><use href="#def" x="450" y="255"/><use href="#def" x="225" y="286"/>
+<path id="route" pathLength="100" d="M95 266 C195 259 263 271 304 213 S365 64 504 67" fill="none" stroke="#bbd9d4" stroke-width="2" stroke-dasharray="1.1 1"/>
+<use id="trail" href="#route" stroke="#ff783d" stroke-width="5" stroke-dasharray="72 100" style="display:none"/>
+<g id="player" transform="translate(391 103)"><circle r="11" fill="#ff783d"/><path stroke="white" stroke-width="3" fill="none" d="M-20 -10V-20H-10M10 -20H20V-10M20 10V20H10M-10 20H-20V10"/></g>
+<text x="24" y="33" fill="#e3f4ea" style="font:13px monospace;letter-spacing:2px">READ THE FIELD</text></svg>
+<div class="controls"><button id="play" type="button">Replay</button><input id="time" aria-label="Position along sample route" type="range" min="0" max="100" value="72"><output for="time" id="clock">1.44 s</output></div></div>
+<figcaption>Drag to follow the player. This sample route is an illustration.</figcaption></figure></section>
+<div class="rule tag"><span>Selected projects</span><span>01 — 05</span></div>
+<article class="row" id="film"><span class="num tag">01</span><div><h2>Read the Field</h2><small>Computer vision · Football</small></div><div><p>Pick one player in a clip. Follow them two seconds at a time, fix the path if it drifts and export the result. You can also pause a play and guess who caught the pass.</p><div class="links"><a href="https://porspective.github.io/read-the-field/film.html">Track a player</a><a href="https://porspective.github.io/read-the-field/">Guess the receiver</a></div></div></article>
+<article class="row" id="mowday"><span class="num tag">02</span><div><h2>Mowday</h2><small>Scheduling · In development</small></div><div><p>What happens to Thursday’s yards when it rains? I’m building Mowday at Crimson Web to help lawn crews handle schedule changes. You can try a sample booking while I work on rain delays.</p><div class="links"><a href="https://porspective.github.io/mowday/">Try a booking</a></div></div></article>
+<article class="row" id="inbox"><span class="num tag">03</span><div><h2>Crimson Web</h2><small>Business software · Inbox</small></div><div><p>Which quote requests still need a reply? I built a sample inbox where you can see how a few rules sort messages and where they get it wrong.</p><div class="links"><a href="https://crimson-web.com/#lab">Test the inbox</a></div></div></article>
+<article class="row" id="keyboard"><span class="num tag">04</span><div><h2>Some Disassembly Required</h2><small>Interactive 3D · Hardware</small></div><div><p>Take a keyboard apart in your browser. Pull the layers away from each other and see where each part sits when the keyboard goes back together.</p><div class="links"><a href="https://porspective.github.io/unbuild/#keyboard">Explore the keyboard</a></div></div></article>
+<article class="row" id="coaster"><span class="num tag">05</span><div><h2>Doodle Drop 3D</h2><small>JavaScript · Three.js · WebGL</small></div><div><p>Draw a roller coaster and ride it from the front seat. I spaced points along the drawing by distance and smoothed them into a curve so the ride follows the shape you drew.</p><div class="links"><a href="https://doodle-drop-3d-porter.porspective.chatgpt.site/">Ride the coaster</a></div></div></article>
+<aside><div class="tag">Crimson Landscaping · Summer 2025</div><p>I owned a mowing and pressure washing business that served about 30 clients a week. That’s where the scheduling problem behind Mowday came from.</p></aside>
+</main>
+<footer><a href="#top">Back to top ↑</a><a href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">Find me on LinkedIn ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id),path=$('route'),trail=$('trail'),time=$('time'),play=$('play'),lengthPx=path.getTotalLength()
+trail.replaceWith(path.cloneNode(false))
+const line=$('player').previousElementSibling
+line.id='progress'
+line.setAttribute('stroke','#ff783d')
+line.setAttribute('stroke-width','5')
+let frame=0
+function draw(n){
+ const p=path.getPointAtLength(lengthPx*n/100)
+ $('player').setAttribute('transform','translate('+p.x+' '+p.y+')')
+ line.setAttribute('stroke-dasharray',n+' 100')
+ time.value=n
+ $('clock').textContent=(n/50).toFixed(2)+' s'
+}
+function stop(){cancelAnimationFrame(frame);frame=0;play.textContent='Replay'}
+time.oninput=()=>{stop();draw(+time.value)}
+play.onclick=()=>{if(frame){stop();return}
+ const start=performance.now()
+ play.textContent='Pause'
+ function tick(t){const n=Math.min(100,Math.max(0,(t-start)/20)); draw(n);if(n<100)frame=requestAnimationFrame(tick);else stop()}
+ frame=requestAnimationFrame(tick)}
+draw(+time.value)
+</script></html>
