@@ -1,33 +1,99 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Porter Robertson | Applied AI & software</title>
-<meta name="description" content="Compare satellite images with ARGUS, explore the Herculaneum scroll experiments, and try Porter's software for football film and small businesses.">
-<meta name="theme-color" content="#f7f5ed">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f5ed;color:#122f32;font:17px/1.54 -apple-system,BlinkMacSystemFont,Arial,sans-serif;--rule:#b7c2b9;--fire:#ae401a;--pine:#123e3a}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--fire)}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #e97038;outline-offset:4px}.wrap{width:min(1180px,90%);margin:auto}header,nav,footer,.split,.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}header,footer,.split{justify-content:space-between}header{padding:24px 0;border-bottom:1px solid var(--rule)}header a,footer a{text-decoration:none;font-size:15px;font-weight:580}.mark{display:flex;align-items:center;gap:12px;letter-spacing:-.3px}.mark b{background:var(--pine);color:white;display:grid;place-items:center;width:39px;height:39px;font:italic 23px Georgia,serif;border-radius:50%}.tag,small,.num{font:600 12px/1.4 ui-monospace,'Courier New',monospace;letter-spacing:.085em;text-transform:uppercase}.tag,.num{color:var(--fire)}.hero{display:grid;grid-template-columns:46fr 54fr;gap:5%;padding:60px 0 66px;align-items:center}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.05em;line-height:1.01}h1{font-size:clamp(78px,8.6vw,125px);margin:22px 0 28px;line-height:.9}h1 i{font-weight:normal;color:var(--fire)}h2{font-size:clamp(36px,4.1vw,60px)}h3{font-size:clamp(27px,3vw,43px)}.intro p{max-width:442px;font-size:clamp(17px,1.4vw,20px);line-height:1.53}.actions{margin-top:25px;font-size:15px;font-weight:600;gap:15px 22px}.solid{background:var(--pine);color:#fff;border:0;padding:13px 20px;text-decoration:none;border-radius:3px;display:inline-block}.solid:hover{background:#255952;color:white}.viewer{background:#123733;padding:13px;color:white;box-shadow:0 12px 28px -18px #13342e80;transform:rotate(.65deg)}.viewer .split{padding:2px 3px 12px;gap:3px 12px}.viewer small{font-size:11px;color:#e3eee9}.viewer small:first-child{color:#f5c279}.photo{position:relative;aspect-ratio:400/295;isolation:isolate;--x:42%;background:#24423d;overflow:hidden}.photo img{display:block;width:100%;height:100%;position:absolute;object-fit:cover}.photo img:nth-child(2){clip-path:inset(0 calc(100% - var(--x)) 0 0)}.photo:before,.photo:after{position:absolute;top:13px;z-index:2;background:#102b2be8;color:white;padding:4px 10px;font:13px monospace}.photo:before{content:'Before';left:12px}.photo:after{content:'After';right:12px}.divider{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:white;display:grid;align-content:center;pointer-events:none}.divider b{display:grid;place-items:center;transform:translateX(-48%);width:46px;height:46px;border-radius:50%;background:#fbf6e6;color:#113432;font:26px Arial;box-shadow:0 1px 8px #0005}input[type=range]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:4;cursor:ew-resize;touch-action:pan-y}.photo:focus-within{outline:3px solid #fcc268}.viewer .read{padding:11px 3px 0;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:10px}.viewer button{padding:8px 12px;min-height:42px;border:1px solid #a7c3b6;background:transparent;color:#fff;border-radius:3px;font-weight:bold}.viewer button:hover{background:#2b514b}.viewer p{font-size:15px;padding:9px 4px 4px;line-height:1.5}.viewer a{color:#ffda93}.credit{display:block;font-size:11px;color:#556968;margin:12px 5px 0}.head{border-top:2px solid var(--pine);padding:28px 0 35px}.head span{align-self:end}.study{display:grid;grid-template-columns:43fr 57fr;gap:6%;align-items:center;padding:38px 0;border-top:1px solid var(--rule)}.study h3,.project h3{margin:14px 0}.study p,.project p{max-width:58ch;color:#314b4a}.viz{aspect-ratio:1.82;position:relative;overflow:hidden}.viz svg{display:block;width:100%;height:100%}.paper{background:#291d16;color:#fff3d8;display:flex;flex-direction:column;justify-content:center;padding:6% 7%;font-size:14px}.paper small{color:#ffd59d}.paper div{display:flex;justify-content:space-between;margin-top:5%}.paper b{display:block;height:12px;background:#bd7545;margin-top:4px}.paper b:last-child{background:#ffe5ac;width:43.4%}.notes{margin-top:20px;border-top:1px solid var(--rule);font-size:15px}.notes summary{padding:12px 0;cursor:pointer;font-weight:600}.notes p{padding-bottom:12px}.project{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:36px 0 54px;border-top:1px solid var(--rule)}.project article{min-width:0}.project h3{font-size:34px}.project p{font-size:16px}.bar{color:white;background:var(--pine);padding:48px 0}.bar p{max-width:610px;margin-top:17px}.bar a:hover{color:#ffda93}footer{padding:24px 0 42px}footer a{padding:8px 0}
-@media(max-width:860px){.hero{grid-template-columns:1fr;gap:36px;padding:40px 0}.intro p{max-width:62ch}.intro h1 br{display:none}.intro h1{font-size:clamp(56px,9.7vw,80px);margin:16px 0 22px}.viewer{transform:none}.study{grid-template-columns:1fr;gap:22px}.viz{max-width:550px;width:100%;margin:auto}.project{grid-template-columns:1fr;gap:38px}.head{padding:25px 0}.mark span{display:none}.wrap{max-width:655px}nav{gap:16px}.study p,.project p{max-width:none}.hero .intro{max-width:680px}}
-@media(max-width:500px){.intro h1 br{display:block}.intro h1{font-size:clamp(56px,17vw,80px)}.hero{padding:28px 0;gap:30px}header{padding:14px 0;gap:6px}header a{font-size:13px}nav{gap:12px}.mark b{width:32px;height:32px;font-size:19px}.tag,small{font-size:10px}.viewer{padding:9px}.viewer small{font-size:9px}.viewer .split{padding-bottom:9px}.viewer .read{font-size:12px}.viewer button{padding:6px 9px}.actions{gap:14px;margin-top:19px;font-size:14px}.credit{line-height:1.35}.paper{font-size:13px}.study{padding:26px 0}.head{gap:10px}footer{gap:12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body id="top">
-<header class="wrap"><a class="mark" href="#top" aria-label="Porter Robertson, top"><b>PR</b><span>Porter Robertson</span></a><nav><a href="#work">Projects</a><a href="https://github.com/Porspective">GitHub ↗</a><a href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">LinkedIn ↗</a></nav></header>
-<main><section class="wrap hero"><div class="intro"><div class="tag">Applied AI &nbsp; / &nbsp; Norman, Oklahoma</div>
-<h1>Porter <br>Robertson<i>.</i></h1><p>I build software to answer questions I get curious about. Where did a city grow? Which defender lost his receiver? Where should we look for ink inside a scroll we can’t unroll?</p>
-<div class="actions"><a class="solid" href="#work">Explore my work ↓</a><a href="https://porspective.github.io/argus/#berlin">Try ARGUS ↗</a></div></div>
-<figure><div class="viewer"><div class="split"><small>ARGUS &nbsp; / &nbsp; Sentinel-2</small><small>Grünheide, Germany</small></div><div class="photo"><img src="later.jpg" alt="Factory buildings and roads in a clearing"><img src="early.jpg" alt="Earlier satellite image of the same area covered by forest"><div class="divider"><b>↔</b></div><input aria-label="Compare the two satellite images" id="range" type="range" min="0" max="100" value="42"></div>
-<div class="read"><span>Drag to compare</span><button id="show" aria-expanded="false" aria-controls="clue">What changed?</button></div>
-<p hidden id="clue">The forest east of the highway became Tesla’s Berlin factory. My model’s first pick landed on the site. <a href="https://porspective.github.io/argus/#berlin">Check the first pin ↗</a></p></div><figcaption class="credit">Contains modified Copernicus Sentinel data. <a href="https://github.com/Porspective/argus/blob/main/NOTICE.md">Image sources</a></figcaption></figure></section>
-<section class="wrap" id="work"><div class="split head"><h2>Selected projects</h2><span class="tag">Field notes &amp; working demos</span></div>
-<article class="study"><div class="viz paper" role="img" aria-label="Peak process memory in a test on an M5 Mac. Direct inkrs used 2,216 MiB and Osprey used 961 MiB."><small>Peak memory &nbsp; / &nbsp; M5 Mac</small><div>inkrs <strong>2,216 MiB</strong></div><b></b><div>Osprey <strong>961 MiB</strong></div><b></b></div><div><span class="num">01 &nbsp; / &nbsp; Scientific computing</span><h3>Project Archive</h3><p>Researchers use CT scans to look for writing inside the Herculaneum scrolls. I built Osprey so two ink detectors could reuse the same GPU memory. Across 65 areas from six papyri, peak memory fell by 57–58% on my Mac. Every ink score matched.</p>
-<div class="actions"><a href="https://github.com/Porspective/osprey-ink">Run the Mac test ↗</a><a href="https://github.com/Porspective/reader3-metal">Fast 140 code ↗</a></div><details class="notes"><summary>What did the comparison prove?</summary><p>I changed the run order and repeated the test. The chart shows the run with Osprey first. The two methods picked the same 15,453 spots to inspect. That tells me the scores survived the change. Reading new letters is a separate challenge.</p></details></div></article>
-<article class="study"><div class="viz"><svg viewBox="0 0 500 275" role="img" aria-label="Average capture on 24 held-out areas, 32.4 percent for the model versus 26.1 percent for following recent growth."><rect width="500" height="275" fill="#dbe6cf"/><g font-family="Arial" fill="#123e3a"><text x="34" y="43" font-size="15" letter-spacing="2">GROWTH CAPTURE  /  24 AREAS</text><text x="34" y="103" font-size="19">Model</text><path d="M36 127H357" stroke="#145245" stroke-width="17"/><text x="380" y="135" font-size="26">32.4%</text><text x="34" y="183" font-size="19">Recent growth rule</text><path d="M36 207H295" stroke="#9b4b2e" stroke-width="17"/><text x="318" y="215" font-size="26">26.1%</text></g></svg></div><div><span class="num">02 &nbsp; / &nbsp; Geospatial machine learning</span><h3>ARGUS</h3><p>I gave my model older maps and asked it to pick 10% of the eligible area. Across 24 places held out of training, those picks captured 32.4% of later mapped growth on average. Following recent development captured 26.1%.</p><div class="actions"><a href="https://porspective.github.io/argus/#map=35.241055,-97.479505&amp;at=norman&amp;growth=512&amp;mode=test">Replay Norman ↗</a><a href="https://github.com/Porspective/argus/blob/main/OUTLOOK.md">Read the test ↗</a></div><details class="notes"><summary>Where did the simpler rule win?</summary><p>In Las Vegas it captured 34.9% of the gains. My model captured 24.7%. These percentages measure how much growth fell inside the selected area. They don’t tell you the odds of a building going up on a particular lot.</p></details></div></article>
-<article class="study"><div class="viz"><svg viewBox="0 0 500 275" role="img" aria-label="Illustration of a receiver cutting across a football field"><defs><pattern id="turf" width="80" height="55" patternUnits="userSpaceOnUse"><path d="M1 0V55M35 24h9" fill="none" stroke="#537385" stroke-width="1.3"/></pattern></defs><rect width="500" height="275" fill="#102e42"/><rect width="500" height="275" fill="url(#turf)"/><path d="M43 199C168 199 211 225 272 140S332 65 431 65" stroke="#f9a06a" stroke-dasharray="10 6" fill="none" stroke-width="5"/><g fill="#97bfd1"><circle cx="157" cy="151" r="10"/><circle cx="329" cy="98" r="10"/><circle cx="108" cy="78" r="10"/><circle cx="430" cy="185" r="10"/></g><circle cx="431" cy="65" r="12" fill="#ef8343"/><path d="M401 55V35h20m20 0h20v20m0 20v20h-20m-20 0h-20V75" stroke="#fff" stroke-width="4" fill="none"/></svg></div><div><span class="num">03 &nbsp; / &nbsp; Computer vision</span><h3>Read the Field</h3><p>Tap a helmet on real football film and follow the player two seconds at a time. When two players cross, you can pause and fix the track. I also built Route Search so you can draw a route and find a similar run in NFL tracking data.</p><div class="actions"><a href="https://porspective.github.io/read-the-field/film.html">Track a player ↗</a><a href="https://porspective.github.io/read-the-field/routes.html">Draw a route ↗</a></div></div></article>
-<div class="project"><article id="ops"><span class="num">04 &nbsp; / &nbsp; Crimson Web</span><h3>AI operations</h3><p>What happens if two Macs try to run the same job? I used Claude Code to build a runner that records a claim before work starts. The second machine checks for that claim before it proceeds.</p><div class="actions"><a href="https://github.com/Porspective/ai-ops-fleet">Inspect the workflow ↗</a><a href="https://crimson-web.com/#lab">Try the inbox ↗</a></div></article>
-<article><span class="num">05 &nbsp; / &nbsp; Acoustics experiment</span><h3>ECHO</h3><p>I’m testing whether a laptop can estimate the distance to a wall from echoes. A repeating signal can look convincing even when it comes from the device itself. My next check is whether it shifts by the right amount when I move the laptop.</p><details class="notes"><summary>What worked in the stationary test?</summary><p>In two fresh runs, a stricter rule rejected all 20 groups tested with the wrong sound pattern. I still need measured movement tests before I can identify a wall reliably.</p></details></article></div>
-<div class="project"><article><span class="num">06 &nbsp; / &nbsp; Small business software</span><h3>Mowday</h3><p>When I ran a lawn service in Oklahoma, one rainy Thursday could change the rest of the week. I’m building Mowday to help crews keep track of customers and move the jobs that get rained out.</p><div class="actions"><a href="https://porspective.github.io/mowday/">Try a sample booking ↗</a></div></article><article><span class="num">07 &nbsp; / &nbsp; Interactive 3D</span><h3>Some Disassembly Required</h3><p>Take a keyboard apart in your browser and see how the layers fit together. You can pull out individual components and put the keyboard back together.</p><div class="actions"><a href="https://porspective.github.io/unbuild/#keyboard">Explore the keyboard ↗</a></div></article></div>
-</section><div class="bar"><div class="wrap"><h2>About me</h2><p>I study Management Information Systems at the University of Oklahoma and run Crimson Web. I’m interested in applied AI and software engineering, especially work where I can test an idea with the people who’ll actually use it.</p><div class="actions"><a href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">Connect on LinkedIn ↗</a><a href="https://crimson-web.com/">Visit Crimson Web ↗</a></div></div></div></main>
-<footer class="wrap"><span>Porter Robertson · Oklahoma</span><a href="#top">Back to top ↑</a></footer>
-<script>
-const range=document.querySelector('#range'),show=document.querySelector('#show'),clue=document.querySelector('#clue');
-function update(){range.parentElement.style.setProperty('--x',range.value+'%');range.setAttribute('aria-valuetext',range.value+'% of the earlier view visible')}
-range.oninput=update;update();
-show.onclick=()=>{clue.hidden=!clue.hidden;show.setAttribute('aria-expanded',String(!clue.hidden));show.textContent=clue.hidden?'What changed?':'Hide answer'};
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eceeea">
+<title>Porter Robertson — Selected work</title>
+<meta name="description" content="Compare satellite images, call the next play and try my software for finding ink inside ancient scrolls. I'm Porter Robertson, an MIS student at the University of Oklahoma.">
+<link rel="stylesheet" href="work.css">
+<link rel="icon" href="mark.svg">
+<script src="work.js" defer></script>
+</head>
+<body id="top">
+<div class="cover">
+<svg id="lines" aria-hidden="true" viewBox="0 0 1400 920" preserveAspectRatio="xMidYMid slice"></svg>
+<header class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="38" height="38" alt=""> Porter Robertson</a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#credentials">Credentials</a><a class="github" href="https://github.com/Porspective">GitHub ↗</a></nav>
+<a class="pill dark contact" href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">LinkedIn <span>↗</span></a></header>
+<main>
+<section class="hero wrap" aria-labelledby="intro">
+<div class="lede">
+<div class="label"><i class="dot"></i> Norman, Oklahoma</div>
+<h1 id="intro">I build software<br>to see what<br>we miss<span>.</span></h1>
+<p>I’m Porter. I’ve been teaching computers to spot new buildings from space, read a defense and look for ink inside ancient scrolls.</p>
+<div class="actions"><a class="pill dark" href="#work">Selected work <span>↓</span></a><a class="pill line" href="#credentials">Credentials</a></div>
+</div>
+<figure id="orbital">
+<svg viewBox="0 0 680 610" role="img" aria-label="Illustration of an observation satellite above two Sentinel images of Grünheide, Germany, before and after a factory was built.">
+<defs>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#ff561d" stop-opacity=".03"/><stop offset="1" stop-color="#ff4d16" stop-opacity=".33"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="#9da3a0"/><stop offset=".49" stop-color="#454948"/><stop offset=".493" stop-color="#131819"/><stop offset="1" stop-color="#606666"/></linearGradient>
+<filter id="shade" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="white" stroke-opacity=".4" stroke-width=".8"/></pattern>
+<path id="plane" d="M0 0H400V327H0Z"/>
+<path id="edge" d="M0 0L245 103 455 5V13L245 112 0 8Z" fill="url(#rim)"/>
+</defs>
+<g class="guides" stroke="currentColor" opacity=".4" fill="none">
+<path d="M73 337V547M319 438V586M529 331V544M283 232V429" stroke-dasharray="3 5"/>
+<path d="M26 336h14m-7 -7v14M600 534h14m-7 -7v14M159 45h14m-7 -7v14"/>
+<ellipse transform="rotate(-27 340 300)" cx="340" cy="300" rx="343" ry="167" stroke-dasharray="3 8"/>
+</g>
+<g id="maps">
+<path d="M62 477L320 587 541 481 284 367Z" fill="#222924" opacity=".26" filter="url(#shade)"/>
+<use href="#edge" x="73" y="457"/>
+<g transform="matrix(.6125 .2575 -.6422 .2997 283 359)">
+<image href="early.jpg" width="400" height="327"/>
+<use href="#plane" fill="url(#grid)" stroke="#1e2b25"/>
+</g>
+<path d="M73 397L318 500 528 402 283 299Z" stroke="#747e7b" fill="#dde7e5" fill-opacity=".66"/>
+<g transform="matrix(.6125 .2575 -.6422 .2997 283 299)">
+<use href="#plane" fill="url(#grid)"/>
+<path d="M148 0L150 239 141 278 135 327M0 312L151 278 286 216 400 198M260 327L282 241 361 220 400 224" fill="none" stroke="#586663" stroke-width="3"/>
+<path d="M154 12L389 14 391 89 312 154 294 213 158 267Z" stroke="#ff4d16" stroke-width="3" fill="#ff5017" fill-opacity=".35"/>
+</g>
+<use href="#edge" x="73" y="337"/>
+<g transform="matrix(.6125 .2575 -.6422 .2997 283 239)">
+<image href="later.jpg" width="400" height="327"/>
+<use href="#plane" fill="url(#grid)" stroke="#2e3b34"/>
+<g fill="none" stroke="#ff5a1f" stroke-width="4"><path d="M162 118h40m-40 0v40M162 230v33h40M286 118h-40m40 0v40M286 230v33h-40"/></g>
+</g>
+<g id="beam">
+<path d="M331 173L215 354 304 391 395 349 305 311Z" fill="url(#light)"/>
+<path d="M331 173L215 354 304 391 395 349 305 311 215 354M331 173L395 349M331 173L304 391" stroke="#ff5219" stroke-opacity=".85" stroke-width="1.1" fill="none"/>
+<circle cx="305" cy="351" r="4" fill="#ff5219" stroke="white" stroke-width="1.5"/>
+</g>
+</g>
+<image id="sat" href="orbiter.png" width="558" height="266" x="15" y="-37" transform="rotate(-24 294 96)"/>
+<g class="callout">
+<path d="M405 326L520 269H643M443 442L537 461H644" stroke="#47514d" fill="none"/>
+<circle cx="405" cy="326" r="3.5"/><circle cx="443" cy="442" r="3.5"/>
+<text x="523" y="256">Factory site</text><text x="541" y="449">Forest</text>
+</g>
+</svg>
+<figcaption><div><b>ARGUS</b> <span>Grünheide, Germany</span></div><button class="compare" type="button" id="compare" aria-haspopup="dialog" aria-controls="viewer" aria-expanded="false">Compare scans <span>↗</span></button></figcaption>
+</figure></section></main></div>
+<section id="work" class="wrap section">
+<div class="sectionhead"><h2>Selected work<span>.</span></h2><span class="label">01 — 07</span></div>
+<div id="projects"></div>
+</section>
+<div class="footwrap"><section id="about" class="wrap bio section">
+<div><div class="label"><i class="dot"></i> About me</div><h2>Porter<br>Robertson<span>.</span></h2>
+<p>I run <a href="https://crimson-web.com/">Crimson Web</a> in Oklahoma. My focus is Management Information Systems. I used to run a lawn service. I still think about how much time I spent moving jobs around every time it rained. That’s where Mowday came from.</p>
+<a class="textlink" href="https://www.linkedin.com/in/porter-robertson-57b9b4326/">Connect on LinkedIn ↗</a></div>
+<div id="credentials"><div class="label">Training &amp; credentials</div>
+<h3>What I’m learning<span>.</span></h3>
+<a class="record" href="https://oaiacademy.credential.net/22582c7e-9303-4a55-8926-d0e17e9cfcde"><span>OpenAI Academy</span>Applied AI Foundations <b>↗</b></a>
+<a class="record" href="https://www.credly.com/badges/7563bd06-93a8-4501-a476-a4a04355c07c/public_url"><span>IBM SkillsBuild</span>Getting Started with Data <b>↗</b></a>
+<a class="record" href="https://academy.claude.com/verify/e39a887cfbc0fa9ceea698667690ae2d"><span>Claude Academy</span>Introduction to evals <b>↗</b></a>
+<details id="proof"><summary>See the projects behind these topics <i></i></summary><section><h4>How I check a prediction</h4><a class="evidence-link" href="https://github.com/Porspective/argus/blob/main/OUTLOOK.md">ARGUS · Compare the forecast with a simple rule ↗</a><ul><li><a href="https://www.credly.com/badges/7563bd06-93a8-4501-a476-a4a04355c07c/public_url">Getting Started with Data ↗</a></li><li><a href="https://academy.claude.com/verify/75a90f9d4766172baedbf38ff062f5f3">AI capabilities and limitations ↗</a></li><li><a href="https://academy.claude.com/verify/e39a887cfbc0fa9ceea698667690ae2d">Introduction to evals ↗</a></li></ul></section><section><h4>Working with AI</h4><a class="evidence-link" href="https://porspective.github.io/read-the-field/">Read the Field · Try to beat the model ↗</a><ul><li><a href="https://oaiacademy.credential.net/22582c7e-9303-4a55-8926-d0e17e9cfcde">Applied AI Foundations ↗</a></li><li><a href="https://www.credly.com/badges/ac4c6e07-a26a-4257-bf0e-26ec7f9caca4/public_url">AI Literacy ↗</a></li><li><a href="https://academy.claude.com/verify/fba2d96082ea230e17ace13f798ae9a9">Claude 101 ↗</a></li><li><a href="https://certificates.simplicdn.net/share/11191870_11533173_1797912688888.pdf">Artificial Intelligence Beginners Guide ↗</a></li></ul></section><section><h4>Building and testing software</h4><a class="evidence-link" href="https://github.com/Porspective/osprey-ink">Osprey · Run a test on your Mac ↗</a><ul><li><a href="https://academy.claude.com/verify/598762fb3e8693cd04d7882f31052278">Claude Code in Action ↗</a></li><li><a href="https://academy.claude.com/verify/a121fd722c7d87479b22d3250b27960e">Claude Code 101 ↗</a></li></ul></section><section><h4>Automation and access</h4><a class="evidence-link" href="https://github.com/Porspective/ai-ops-fleet">AI operations · See how jobs are assigned ↗</a><ul><li><a href="https://learn.microsoft.com/api/achievements/share/en-us/porterrobertson-5250/8MR8CR2W?sharingId=B55BC71C28CB8428">Get started with generative AI and agents in Azure ↗</a></li><li><a href="https://academy.claude.com/verify/e1a6c5730b6523b43ac1d826cc9563f2">Introduction to Claude Cowork ↗</a></li><li><a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6b28950860c081e781bc7d01_1797983171711_completion_certificate.pdf">Cyber Job Simulation ↗</a></li></ul></section></details>
+<a class="pill dark" href="https://porspective.github.io/developer-badges/">All badges &amp; certificates <span>↗</span></a></div>
+</section>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="32" height="32" alt="">Porter Robertson</a><a href="https://github.com/Porspective">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+</div>
+<dialog id="viewer" aria-labelledby="scene"><div class="dialoghead"><div><div class="label">ARGUS / Sentinel-2</div><h3 id="scene">Grünheide, Germany</h3></div><button aria-label="Close comparison" id="close">×</button></div>
+<div class="photo"><img src="later.jpg" alt="Factory buildings and roads in the clearing"><img src="early.jpg" alt="Earlier view of the same patch of forest"><span>Before</span><span>After</span><div class="bar"><b>↔</b></div><input id="range" aria-label="Drag to compare satellite images" type="range" min="0" max="100" value="50"></div>
+<p>Drag the line across the highway. The patch of forest on its right became Tesla’s Berlin factory.</p>
+<a class="textlink" href="https://porspective.github.io/argus/#berlin">Open this site in ARGUS ↗</a></dialog>
+<small class="sources wrap">Contains modified Copernicus Sentinel data. Satellite and map overlay are illustrations. <a href="https://github.com/Porspective/argus/blob/main/NOTICE.md">Image sources ↗</a></small>
+</body></html>
