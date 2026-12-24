@@ -1,0 +1,1 @@
+Edit project facts, diagrams and URLs in render-projects.cjs. Run `node render-projects.cjs` from the repository root and commit the updated docs/index.html with the source. The site works without a build server. Keep the markers and case links.

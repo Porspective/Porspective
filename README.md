@@ -1,8 +1,12 @@
 # Porter Robertson
 
-I build software in Oklahoma and run [Crimson Web](https://crimson-web.com/). One summer I ran a landscaping business with about 30 clients a week. A question from that summer stuck with me. If Thursday gets rained out, where do all those yards go?
+I’m a software developer in Norman, Oklahoma and the founder of [Crimson Web](https://crimson-web.com/). I build websites and software for small businesses. I’m developing [Mowday](https://porspective.github.io/mowday/), a smart calendar for lawn crews, after managing about 30 lawn customers a week myself.
 
-That’s what I’m working on with **[Mowday](https://porspective.github.io/mowday/)**. You can try the sample booking flow while I work on rescheduling.
+### Three experiments you can check
+
+- [ARGUS](https://porspective.github.io/Porspective/argus/) · Can older satellite maps predict where a city will grow?
+- [Project Archive](https://porspective.github.io/Porspective/project-archive/) · How much memory can two ink detectors share on a Mac?
+- [Read the Field](https://porspective.github.io/Porspective/read-the-field/) · When does a run-pass model beat a simple rule?
 
 ### Things you can try in a browser
 
